@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"pt.pa"},{"l":"pt.pa.controller"},{"l":"pt.pa.memento"},{"l":"pt.pa.model"},{"l":"pt.pa.observer"},{"l":"pt.pa.utils"},{"l":"pt.pa.view"},{"l":"pt.pa.view.dialogs"},{"l":"pt.pa.view.leastcost"},{"l":"pt.pa.view.personalizedpath"}];updateSearchResults();

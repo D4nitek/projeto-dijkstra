@@ -1,0 +1,13 @@
+2025-08-13 09:57:42 INFO  pt.pa.LoggerManager - Application started
+2025-08-13 09:57:47 INFO  pt.pa.LoggerManager - User calculating the least cost path
+2025-08-13 09:57:56 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-08-13 09:57:59 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-08-13 09:58:08 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-08-13 09:58:16 INFO  pt.pa.LoggerManager - Showing metrics to user
+2025-08-13 10:20:20 INFO  pt.pa.LoggerManager - Application started
+2025-08-13 10:20:29 INFO  pt.pa.LoggerManager - Showing stops by limit to user
+2025-08-13 10:20:32 ERROR pt.pa.LoggerManager - Occurred a error removing a route from the map
+2025-08-13 10:20:32 INFO  pt.pa.LoggerManager - User calculating the least cost path
+2025-08-13 10:20:57 INFO  pt.pa.LoggerManager - User removed a route from the map
+2025-08-13 10:20:57 ERROR pt.pa.LoggerManager - Occurred a error removing a route from the map
+2025-08-13 10:23:32 INFO  pt.pa.LoggerManager - Application started

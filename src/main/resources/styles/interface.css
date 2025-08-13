@@ -1,0 +1,81 @@
+.background {
+    -fx-background-image: url('../images/background.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #424242;
+    -fx-border-width: 1;
+    -fx-text-fill: #424242;
+    -fx-font-size: 14px;
+}
+.text-field:focused {
+    -fx-border-color: #424242;
+    -fx-background-color: white;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial";
+    -fx-text-fill: black;
+}
+
+.button {
+    -fx-background-color: white;
+    -fx-padding: 10 20;
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial";
+    -fx-text-fill: black;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #e6e6e6;
+}
+
+.button:pressed {
+    -fx-background-color: #d0d0d0;
+}
+
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #2a2a2a;
+    -fx-padding: 5px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #f4f4f4;
+    -fx-control-inner-background: #f4f4f4;
+    -fx-border-color: #2a2a2a;
+}
+
+.combo-box-popup .list-view .cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #000000;
+    -fx-padding: 5px;
+}
+
+.combo-box-popup .list-view .cell:hover {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-view .cell:selected {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+}
+
+.radio-button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Arial";
+    -fx-text-fill: black;
+}
+
+.radio-button:selected {
+    -fx-mark-color: black;
+}

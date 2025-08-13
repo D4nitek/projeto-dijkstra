@@ -1,0 +1,36 @@
+<configuration>
+    <!-- Define o formato e local do arquivo de log com rotação -->
+    <appender name="ROLLING_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!-- Arquivo principal de log -->
+        <file>logs/loggerUserOperations.log</file>
+
+        <!-- Política de rotação com base no tamanho do arquivo -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- Nome dos arquivos rotacionados -->
+            <fileNamePattern>logs/loggerUserOperations.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <!-- Tamanho máximo de cada arquivo de log -->
+            <maxFileSize>10MB</maxFileSize>
+            <!-- Quantidade máxima de arquivos antigos a manter -->
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <!-- Formato das mensagens no arquivo -->
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Define um appender para console -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Define os níveis de log -->
+    <root level="debug">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="ROLLING_FILE" />
+    </root>
+</configuration>
+

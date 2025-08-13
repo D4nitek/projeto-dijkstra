@@ -1,0 +1,10 @@
+pt.pa
+pt.pa.controller
+pt.pa.memento
+pt.pa.model
+pt.pa.observer
+pt.pa.utils
+pt.pa.view
+pt.pa.view.dialogs
+pt.pa.view.leastcost
+pt.pa.view.personalizedpath

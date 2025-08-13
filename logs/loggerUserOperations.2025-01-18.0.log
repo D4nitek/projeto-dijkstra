@@ -1,0 +1,25 @@
+2025-01-17 15:18:25 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 15:18:33 INFO  pt.pa.LoggerManager - User calculating the least cost path
+2025-01-17 15:19:16 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:23 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:24 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:26 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:35 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:38 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:40 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:42 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:19:44 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:22:23 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 15:22:27 INFO  pt.pa.LoggerManager - Showing stops by limit to user
+2025-01-17 15:22:28 INFO  pt.pa.LoggerManager - User calculating the least cost path
+2025-01-17 15:22:41 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:22:43 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:22:45 INFO  pt.pa.LoggerManager - User seeing least cost path
+2025-01-17 15:30:12 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 15:44:53 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 15:48:39 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 22:52:45 INFO  pt.pa.LoggerManager - Application started
+2025-01-17 22:53:06 INFO  pt.pa.LoggerManager - User personalizing a path
+2025-01-17 22:54:20 INFO  pt.pa.LoggerManager - User personalizing a path
+2025-01-17 22:54:39 INFO  pt.pa.LoggerManager - Showing stops by limit to user
+2025-01-17 22:54:50 INFO  pt.pa.LoggerManager - Showing metrics to user
